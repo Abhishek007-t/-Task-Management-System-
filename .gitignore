@@ -1,0 +1,11 @@
+# Sensitive files - DO NOT push
+setup_admin.php
+check_admin.php
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
